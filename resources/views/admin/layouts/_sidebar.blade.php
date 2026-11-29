@@ -612,6 +612,8 @@
                      'd'=>'M21 12a9 9 0 11-18 0 9 9 0 0118 0zM3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 010 18M12 3a15 15 0 000 18'],
                     ['r'=>'admin.marketing.reports',         'p'=>'admin.marketing.reports',     'l'=>__('nav.marketing.reports'),   'perm'=>'marketing.reports.view',
                      'd'=>'M3 3v18h18 M7 14l4-4 4 4 5-5'],
+                    ['r'=>'admin.marketing.social',          'p'=>'admin.marketing.social*',     'l'=>'تقارير السوشيال',             'perm'=>'marketing.reports.view',
+                     'd'=>'M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z'],
                     ['r'=>'admin.marketing.staff-performance','p'=>'admin.marketing.staff-performance','l'=>__('nav.marketing.performance'),'perm'=>'marketing.reports.view','mgr'=>true,
                      'd'=>'M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z'],
                     ['r'=>'admin.marketing.leads-board',     'p'=>'admin.marketing.leads-board',  'l'=>__('nav.marketing.board'),     'perm'=>'leads-board.view',

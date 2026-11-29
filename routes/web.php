@@ -295,6 +295,9 @@ Route::prefix('admin')->name('admin.')->group(function () {
             Route::post('website-leads/{lead}/assign', [\App\Http\Controllers\Admin\Marketing\WebsiteLeadController::class, 'assign'])->name('website-leads.assign');
 
             Route::get('reports', [\App\Http\Controllers\Admin\Marketing\ReportsController::class, 'index'])->name('reports');
+            // تقارير السوشيال (Meta) + مزامنة يدوية
+            Route::get('social',       [\App\Http\Controllers\Admin\Marketing\SocialReportController::class, 'index'])->name('social');
+            Route::post('social/sync', [\App\Http\Controllers\Admin\Marketing\SocialReportController::class, 'sync'])->name('social.sync');
             Route::get('staff-performance', [\App\Http\Controllers\Admin\Marketing\StaffPerformanceController::class, 'index'])->name('staff-performance');
 
             // Leads board (branch-grouped dashboard + auto-assign)

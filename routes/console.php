@@ -20,6 +20,9 @@ Schedule::command('leads:notify-stale')->dailyAt('09:00');
 // Notify CS staff about follow-ups due today or overdue
 Schedule::command('leads:notify-followups')->hourly();
 
+// سحب إعلانات Meta و Leads الفورمات — كل ساعة علشان الـ Lead يوصل بسرعة
+Schedule::command('social:sync-meta')->hourly();
+
 // Notify about complaints still open after 7 days
 Schedule::command('complaints:notify-stale')->dailyAt('09:30');
 

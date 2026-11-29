@@ -13,7 +13,7 @@ class Campaign extends Model
     use HasFactory, SoftDeletes;
 
     protected $fillable = [
-        'name', 'description', 'sheet_url', 'budget',
+        'name', 'platform', 'external_campaign_id', 'description', 'sheet_url', 'budget',
         'start_date', 'end_date', 'branch_id', 'admin_id', 'active',
     ];
 

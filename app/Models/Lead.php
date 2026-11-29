@@ -15,7 +15,7 @@ class Lead extends Model
     protected $fillable = [
         'campaign_id', 'name', 'phone', 'city', 'nationality_id',
         'branch_id', 'assigned_admin_id', 'referred_by_admin_id',
-        'source', 'status', 'notes', 'client_id', 'last_contacted_at',
+        'source', 'external_id', 'status', 'notes', 'client_id', 'last_contacted_at',
     ];
 
     protected function casts(): array

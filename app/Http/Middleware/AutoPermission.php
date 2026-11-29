@@ -234,6 +234,8 @@ class AutoPermission
 
         // ── Marketing: Reports ────────────────────────────────────────────────
         'admin.marketing.reports'            => 'marketing.reports.view',
+        'admin.marketing.social'             => 'marketing.reports.view',
+        'admin.marketing.social.sync'        => 'marketing.reports.view',
         'admin.marketing.staff-performance'  => 'marketing.reports.view',
         // ── بانرات الموقع ─────────────────────────────────────────────────────
         'admin.banners.index'   => 'banners.view',
